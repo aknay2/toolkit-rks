@@ -67,3 +67,4 @@ def main():
 
 
 main()# soal 3:program tetap jalan walau ports.txt tidak ada
+# soal 1: hash SHA-256 dipakai untuk cek intergritas berkas
