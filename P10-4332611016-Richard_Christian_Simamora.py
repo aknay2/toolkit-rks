@@ -66,4 +66,4 @@ def main():
             print("Pilihan tidak valid.")
 
 
-main()
+main()# soal 3:program tetap jalan walau ports.txt tidak ada
